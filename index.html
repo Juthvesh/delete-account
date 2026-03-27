@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delete Account - Azure EdTech Tutor App</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      background: #f5f8ff;
+      margin: 0;
+      padding: 20px;
+      color: #1e293b;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      color: #dc2626;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin-top: 30px;
+      color: #24345a;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 15px;
+      color: #475569;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 16px;
+      background: #dc2626;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #b91c1c;
+    }
+
+    .success {
+      display: none;
+      margin-top: 20px;
+      background: #ecfdf5;
+      border: 1px solid #bbf7d0;
+      padding: 15px;
+      border-radius: 10px;
+      color: #065f46;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Delete Account</h1>
+
+  <p>
+    If you wish to delete your Azure EdTech Tutor App account, you can submit a request below.
+    Once processed, your account and all associated data will be permanently removed.
+  </p>
+
+  <h2>Before You Proceed</h2>
+  <ul>
+    <li>All your course enrollments and learning history will be deleted</li>
+    <li>Tutor-created courses and earnings data will be removed</li>
+    <li>This action cannot be undone</li>
+  </ul>
+
+  <h2>Submit Request</h2>
+
+  <form id="deleteForm">
+    <input type="text" placeholder="Full Name" required />
+    <input type="email" placeholder="Registered Email" required />
+    <input type="tel" placeholder="Phone Number" required />
+    <textarea placeholder="Reason for deletion (optional)"></textarea>
+
+    <button type="submit">Delete My Account</button>
+  </form>
+
+  <div class="success" id="successMsg">
+    Your request has been submitted successfully. Our team will process your account deletion within 3–5 working days.
+  </div>
+
+</div>
+
+<script>
+  const form = document.getElementById("deleteForm");
+  const success = document.getElementById("successMsg");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    form.style.display = "none";
+    success.style.display = "block";
+  });
+</script>
+
+</body>
+</html>
